@@ -3,19 +3,19 @@
 
 :root {
   /* Primary Colors - Light Mode */
-  --cfei-blue:      #0f172a;
-  --cfei-red:       #dc2626;
-  --cfei-yellow:    #fbbf24;
+  --school-blue:      #0f172a;
+  --school-red:       #dc2626;
+  --school-yellow:    #fbbf24;
   
   /* Secondary Colors */
-  --cfei-cyan:      #06b6d4;
-  --cfei-purple:    #7c3aed;
-  --cfei-emerald:   #10b981;
+  --school-cyan:      #06b6d4;
+  --school-purple:    #7c3aed;
+  --school-emerald:   #10b981;
   
   /* Neutral Colors */
-  --cfei-dark:      #0f172a;
-  --cfei-light:     #f8fafc;
-  --cfei-gray:      #64748b;
+  --school-dark:      #0f172a;
+  --school-light:     #f8fafc;
+  --school-gray:      #64748b;
   
   /* Legacy aliases for compatibility */
   --inform-blue:    #0f172a;
@@ -51,13 +51,13 @@
 [data-landing="dark"] {
   --inform-bg: #0f172a;
   --inform-card: #1e293b;
-  --cfei-light: #1e293b;
+  --school-light: #1e293b;
 }
 
 [data-theme="dark"] {
   --inform-bg: #f5f5f5;
   --inform-card: white;
-  --cfei-light: white;
+  --school-light: white;
 }
 
 body {
@@ -1147,7 +1147,7 @@ html:not([data-theme="dark"]) .kiosk-bg .display-4 span {
   background: white;
   border-radius: 1.5rem;
   border-left: 4px solid;
-  border-left-color: var(--cfei-blue);
+  border-left-color: var(--school-blue);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   transition: all 0.3s ease;
   position: relative;
@@ -1167,7 +1167,7 @@ html:not([data-theme="dark"]) .kiosk-bg .display-4 span {
 }
 
 .card-accent-line:hover {
-  border-left-color: var(--cfei-red);
+  border-left-color: var(--school-red);
   transform: translateX(4px);
 }
 
@@ -1332,8 +1332,8 @@ html:not([data-theme="dark"]) .kiosk-bg .display-4 span {
 /* Outline Button with Hover Fill */
 .btn-outline-fill {
   background: transparent;
-  border: 2px solid var(--cfei-blue);
-  color: var(--cfei-blue);
+  border: 2px solid var(--school-blue);
+  color: var(--school-blue);
   border-radius: 0.75rem;
   padding: 10px 22px;
   font-weight: 600;
@@ -1349,7 +1349,7 @@ html:not([data-theme="dark"]) .kiosk-bg .display-4 span {
   left: -100%;
   width: 100%;
   height: 100%;
-  background: var(--cfei-blue);
+  background: var(--school-blue);
   z-index: -1;
   transition: left 0.3s ease;
 }
@@ -1764,7 +1764,7 @@ html:not([data-theme="dark"]) .kiosk-bg .display-4 span {
 
 .input-enhanced:focus {
   outline: none;
-  border-color: var(--cfei-blue);
+  border-color: var(--school-blue);
   box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.1), 0 0 0 6px rgba(15, 23, 42, 0.05);
   background: white;
   transform: translateY(-2px);
@@ -1903,7 +1903,7 @@ html:not([data-theme="dark"]) .kiosk-bg .display-4 span {
   width: 50px;
   height: 50px;
   border: 4px solid rgba(15, 23, 42, 0.1);
-  border-top: 4px solid var(--cfei-blue);
+  border-top: 4px solid var(--school-blue);
   border-radius: 50%;
   animation: spin 1s linear infinite;
 }
@@ -1988,7 +1988,7 @@ html:not([data-theme="dark"]) .kiosk-bg .display-4 span {
 .sidebar-nav-item.active {
   color: white;
   background: rgba(255, 255, 255, 0.1);
-  border-left-color: var(--cfei-yellow);
+  border-left-color: var(--school-yellow);
 }
 
 .sidebar-nav-item:hover::before,
@@ -2106,7 +2106,7 @@ html:not([data-theme="dark"]) .kiosk-bg .display-4 span {
   top: -8px;
   left: 16px;
   font-size: 0.875rem;
-  color: var(--cfei-blue);
+  color: var(--school-blue);
   background: white;
   padding: 0 4px;
 }
@@ -2137,7 +2137,7 @@ html {
 
 /* Focus Visible */
 :focus-visible {
-  outline: 2px solid var(--cfei-blue);
+  outline: 2px solid var(--school-blue);
   outline-offset: 2px;
 }
 

@@ -162,9 +162,9 @@ export default function ProfilePage() {
         <div className="container py-3">
           <div className="d-flex align-items-center justify-content-between">
             <Link href="/" className="d-flex align-items-center gap-3 text-decoration-none text-dark">
-              <img src="/cfei-logo.jpg" alt="CFEI" className="rounded-circle" style={{ width: "40px", height: "40px", objectFit: "cover", border: "2px solid #dc2626" }} />
+              <img src="/school-logo.png" alt="School Logo" className="rounded-circle" style={{ width: "40px", height: "40px", objectFit: "cover", border: "2px solid #dc2626" }} />
               <div>
-                <h5 className="mb-0 fw-bold" style={{ color: "#dc2626" }}>Cebu Far East Institute</h5>
+                <h5 className="mb-0 fw-bold" style={{ color: "#dc2626" }}>[School Name]</h5>
                 <p className="mb-0 text-muted small">Student Information System</p>
               </div>
             </Link>
@@ -457,7 +457,7 @@ export default function ProfilePage() {
       <footer className="py-4" style={{ background: dark ? "#071025" : "#dc2626", color: "white" }}>
         <div className="container">
           <p className="text-center small mb-0" style={{ color: dark ? "rgba(255,255,255,0.6)" : "white" }}>
-            © 2026 Cebu Far East Institute. All rights reserved.
+            © 2026 [School Name]. All rights reserved.
           </p>
         </div>
       </footer>

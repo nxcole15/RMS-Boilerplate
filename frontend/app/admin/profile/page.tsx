@@ -19,7 +19,7 @@ interface AdminProfileData {
 const INITIAL_PROFILE: AdminProfileData = {
   id: "ADM001",
   name: "Admin User",
-  email: "admin@cfei.edu",
+  email: "admin@school.edu",
   phone: "+63 920 123 4567",
   address: "789 Cebu City, Cebu",
   role: "Administrator",
@@ -33,7 +33,7 @@ export default function AdminProfilePage() {
   const [editMode, setEditMode] = useState(false);
   const [loading, setLoading] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
-  const [profilePicture, setProfilePicture] = useState<string>("/cfei-logo.jpg");
+  const [profilePicture, setProfilePicture] = useState<string>("/school-logo.png");
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const handleSave = () => {
@@ -49,7 +49,7 @@ export default function AdminProfilePage() {
   const handleCancel = () => {
     setEditMode(false);
     setProfile(INITIAL_PROFILE);
-    setProfilePicture("/cfei-logo.jpg");
+    setProfilePicture("/school-logo.png");
   };
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {

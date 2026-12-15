@@ -195,7 +195,7 @@ function Sidebar({ active, setActive, show, setShow, onExpandChange, student }: 
         {/* Logo */}
         <div className="sidebar-brand">
           <div className="sidebar-brand-group" style={{ flexDirection: "column", alignItems: "center", justifyContent: "center", width: "100%", borderBottom: "1px solid #f3f4f6", paddingBottom: "1rem" }}>
-            <img src="/cfei-logo.jpg" alt="CFEI" className="sidebar-brand-logo" />
+            <img src="/school-logo.png" alt="School Logo" className="sidebar-brand-logo" />
             <div className="sidebar-brand-info" style={{ alignItems: "center", textAlign: "center", marginTop: 10 }}>
               <div className="sidebar-brand-title" style={{ color: "#1f2937" }}>Student Portal</div>
               <div style={{ color:"#6b7280", fontSize:11 }}>{student ? `${(student as any).course ?? ""} ${(student as any).year_level ? `Year ${(student as any).year_level}` : ""}`.trim() : ""}</div>
@@ -2661,7 +2661,7 @@ function ProfilePanel({ student }: { student?: {
                     <div className="fw-semibold mb-1" style={{ fontSize:"0.85rem", color:"#1d4ed8" }}>Need to update your information?</div>
                     <div style={{ fontSize:"0.82rem", color:"#3b82f6" }}>
                       Please visit the Registrar&apos;s Office or email{" "}
-                      <a href="mailto:registrar@cfei.edu.ph" style={{ color:"#2563eb", fontWeight:600 }}>registrar@cfei.edu.ph</a>{" "}
+                      <a href="mailto:registrar@school.edu.ph" style={{ color:"#2563eb", fontWeight:600 }}>registrar@school.edu.ph</a>{" "}
                       with your updated details.
                     </div>
                   </div>

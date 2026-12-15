@@ -16,16 +16,16 @@ interface Location {
 }
 
 const location: Location = {
-  id: "basak",
-  name: "CFEI Basak Lapu-Lapu Campus",
+  id: "campus",
+  name: "[School] Main Campus",
   latitude: 10.289056563576253,
   longitude: 123.96923785121021,
-  address: "Basak, Lapu-Lapu City, 6015, Cebu, Philippines",
-  phone: "(032) 273 1081",
-  email: "cfeiinc@gmail.com",
-  facebook: "https://www.facebook.com/CFEI2021",
+  address: "[School Address]",
+  phone: "[School Phone]",
+  email: "[School Email]",
+  facebook: "#",
   mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m24!1m12!1m3!1d583.5532438693946!2d123.96872529699466!3d10.288741978087055!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m9!3e6!4m3!3m2!1d10.351287899999999!2d123.9452427!4m3!3m2!1d10.2890566!2d123.9692379!5e0!3m2!1sen!2sph!4v1785335892379!5m2!1sen!2sph",
-  description: "Our main campus in Basak, Lapu-Lapu City features modern facilities, classrooms, laboratories, and a welcoming learning environment for all students."
+  description: "Our main campus features modern facilities, classrooms, laboratories, and a welcoming learning environment for all students."
 };
 
 export default function InteractiveMap() {
@@ -35,9 +35,9 @@ export default function InteractiveMap() {
         {/* Header */}
         <div className="text-center mb-5">
           <h6 className="fw-semibold mb-2" style={{ color: "#f97316" }}>Our Campus</h6>
-          <h2 className="h1 fw-bold mb-3" style={{ color: "#dc2626" }}>Visit Cebu Far East Institute</h2>
+          <h2 className="h1 fw-bold mb-3" style={{ color: "#dc2626" }}>Visit [School Name]</h2>
           <p className="text-muted" style={{ maxWidth: "700px", margin: "0 auto" }}>
-            Located in the heart of Basak, Lapu-Lapu City, our campus offers state-of-the-art facilities and a vibrant learning environment. Come visit us and experience CFEI firsthand.
+            Our campus offers state-of-the-art facilities and a vibrant learning environment. Come visit us and experience our school firsthand.
           </p>
         </div>
 

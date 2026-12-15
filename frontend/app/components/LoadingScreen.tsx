@@ -52,7 +52,7 @@ export default function LoadingScreen({ onDone }: { onDone: () => void }) {
             animation: "sunGlowPulse 2s ease-in-out infinite",
             position: "relative", zIndex: 1,
           }}>
-            <Image src="/cfei-logo.jpg" alt="Cebu Far East Institute" width={140} height={140} priority style={{ borderRadius: "50%", objectFit: "cover" }} />
+            <Image src="/school-logo.png" alt="School Logo" width={140} height={140} priority style={{ borderRadius: "50%", objectFit: "cover" }} />
           </div>
         </div>
 
@@ -71,7 +71,7 @@ export default function LoadingScreen({ onDone }: { onDone: () => void }) {
               fontSize: "2rem",
             }}
           >
-            Cebu Far East Institute
+            [School Name]
           </h1>
           <p
             className="fst-italic small mb-0"

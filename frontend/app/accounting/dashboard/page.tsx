@@ -588,7 +588,7 @@ export default function AccountingDashboardPage() {
       <div className={`accounting-sidebar position-fixed top-0 start-0 h-100 d-flex flex-column flex-shrink-0 ${showSidebar ? "" : "d-none d-lg-flex"}`} style={{ width: 256, zIndex: 1045, background: "#ffffff", overflowY: "auto", overflowX: "hidden", boxShadow: "2px 0 8px rgba(0,0,0,0.1)", scrollbarWidth: "none", msOverflowStyle: "none" } as React.CSSProperties}>
         <style>{`.accounting-sidebar::-webkit-scrollbar { display: none; }`}</style>
         <div className="p-4 d-flex flex-column align-items-center border-bottom" style={{ borderColor: "#f1f5f9" }}>
-          <Image src="/cfei-logo.jpg" alt="CFEI" className="rounded-circle mb-3 sidebar-brand-logo" width={180} height={180} />
+          <Image src="/school-logo.png" alt="School Logo" className="rounded-circle mb-3 sidebar-brand-logo" width={180} height={180} />
           <div className="text-center">
             <div className="fw-bold" style={{ fontSize: "1.1rem", color: "#1f2937" }}>Accounting</div>
             <div className="small" style={{ color: "#6b7280" }}>Payment Management</div>
@@ -1462,7 +1462,7 @@ export default function AccountingDashboardPage() {
                             {accountingName ? accountingName.split(" ").map((n: string) => n[0]).join("").slice(0, 2).toUpperCase() : "AC"}
                           </div>
                           <h4 className="fw-bold mb-1" style={{ color:"#1e293b" }}>{accountingName || "Accounting User"}</h4>
-                          <p className="text-muted small mb-3">accounting@cfei.edu.ph</p>
+                          <p className="text-muted small mb-3">accounting@school.edu.ph</p>
                           <div className="d-flex flex-wrap justify-content-center gap-2 mb-4">
                             <span className="badge rounded-pill px-3 py-2" style={{ background:"rgba(107,114,128,0.1)", color:"#374151", border:"1px solid rgba(107,114,128,0.25)", fontWeight:600 }}>Accounting Officer</span>
                             <span className="badge rounded-pill px-3 py-2" style={{ background:"#f0fdf4", color:"#16a34a", border:"1px solid #bbf7d0", fontWeight:600 }}>Active</span>
@@ -1491,7 +1491,7 @@ export default function AccountingDashboardPage() {
                               </div>
                               <div style={{ overflow:"hidden" }}>
                                 <div className="text-muted" style={{ fontSize:"0.7rem", textTransform:"uppercase", letterSpacing:"0.05em" }}>Email</div>
-                                <div className="fw-semibold text-truncate" style={{ fontSize:"0.84rem", color:"#1e293b" }}>accounting@cfei.edu.ph</div>
+                                <div className="fw-semibold text-truncate" style={{ fontSize:"0.84rem", color:"#1e293b" }}>accounting@school.edu.ph</div>
                               </div>
                             </div>
                             <div className="d-flex align-items-center gap-3">
@@ -1563,7 +1563,7 @@ export default function AccountingDashboardPage() {
                             <div className="row g-3">
                               <div className="col-md-6">
                                 <label className="form-label small fw-semibold text-uppercase text-muted" style={{ fontSize:10.5 }}>Email</label>
-                                <input type="email" className="form-control rounded-3" value="accounting@cfei.edu.ph" disabled style={{ border:"1.5px solid #e2e8f0", background:"#f8fafc" }} />
+                                <input type="email" className="form-control rounded-3" value="accounting@school.edu.ph" disabled style={{ border:"1.5px solid #e2e8f0", background:"#f8fafc" }} />
                               </div>
                               <div className="col-md-6">
                                 <label className="form-label small fw-semibold text-uppercase text-muted" style={{ fontSize:10.5 }}>Department</label>

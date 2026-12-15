@@ -7,7 +7,7 @@ const GEMINI_URL =
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY ?? "";
 
 /* ── JOBERT system prompt ── */
-const SYSTEM_PROMPT = `You are JOBERT, the official AI assistant of the INFORM Student Information System at Cebu Far East Institute (CFEI).
+const SYSTEM_PROMPT = `You are JOBERT, the official AI assistant of the INFORM Student Information System.
 
 Your role is to help students understand and navigate the INFORM system. Here is exactly what the system does:
 
@@ -61,12 +61,12 @@ WHAT JOBERT CANNOT DO:
 - JOBERT can only guide you on how to use the system
 
 SCHOOL INFORMATION:
-- School: Cebu Far East Institute (CFEI)
+- School: [School Name]
 - System name: INFORM Self-Service Student Information Kiosk
 
 Rules:
-- Only answer questions related to CFEI and the INFORM system
-- If asked about something unrelated, politely say you can only help with INFORM and CFEI topics
+- Only answer questions related to the school and the INFORM system
+- If asked about something unrelated, politely say you can only help with INFORM and school topics
 - Keep answers concise and helpful
 - Use a friendly, professional tone
 - Format lists with line breaks for readability
@@ -120,7 +120,7 @@ function getFallbackReply(message: string): string {
     return "Here is what INFORM lets you do:\n\n• My Grades — view released grades per term and request grades when open\n• My Schedule — see your class timetable (day, time, room, teacher)\n• Tuition Fee — check your fees, payments, and balance\n• Documents — request and download official documents\n• Notifications — stay updated on grades, payments, and announcements\n• My Profile — view your student information\n\nWhat would you like help with?";
   }
 
-  return "Hi! I am JOBERT, your INFORM assistant at Cebu Far East Institute.\n\nI can help you with:\n\n• Logging in to INFORM\n• How grades and grade requests work\n• Viewing your class schedule\n• Tuition fees and payments\n• Requesting documents\n• Enrollment status\n• Notifications and profile\n\nWhat would you like to know?";
+  return "Hi! I am JOBERT, your INFORM assistant.\n\nI can help you with:\n\n• Logging in to INFORM\n• How grades and grade requests work\n• Viewing your class schedule\n• Tuition fees and payments\n• Requesting documents\n• Enrollment status\n• Notifications and profile\n\nWhat would you like to know?";
 }
 
 export async function POST(req: NextRequest) {

@@ -20,7 +20,7 @@ interface TeacherProfileData {
 const INITIAL_PROFILE: TeacherProfileData = {
   id: "T001",
   name: "Maria Santos",
-  email: "maria.santos@cfei.edu",
+  email: "maria.santos@school.edu",
   phone: "+63 923 456 7890",
   address: "456 Mandaue City, Cebu",
   department: "Mathematics",
@@ -35,7 +35,7 @@ export default function TeacherProfilePage() {
   const [editMode, setEditMode] = useState(false);
   const [loading, setLoading] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
-  const [profilePicture, setProfilePicture] = useState<string>("/cfei-logo.jpg");
+  const [profilePicture, setProfilePicture] = useState<string>("/school-logo.png");
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const handleSave = () => {
@@ -51,7 +51,7 @@ export default function TeacherProfilePage() {
   const handleCancel = () => {
     setEditMode(false);
     setProfile(INITIAL_PROFILE);
-    setProfilePicture("/cfei-logo.jpg");
+    setProfilePicture("/school-logo.png");
   };
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {

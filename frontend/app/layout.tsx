@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   description:
     "Access your academic records, enrollment, grades, and more — anytime, anywhere on campus.",
   icons: {
-    icon: "/cfei-logo.jpg",
-    shortcut: "/cfei-logo.jpg",
-    apple: "/cfei-logo.jpg",
+    icon: "/school-logo.png",
+    shortcut: "/school-logo.png",
+    apple: "/school-logo.png",
   },
 };
 

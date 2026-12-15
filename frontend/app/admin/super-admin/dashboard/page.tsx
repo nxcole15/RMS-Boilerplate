@@ -281,7 +281,7 @@ export default function SuperAdminDashboardPage() {
       {showSidebar && <div className="position-fixed top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-lg-none" style={{ zIndex: 1040 }} onClick={() => setShowSidebar(false)} />}
       <div className={`position-fixed top-0 start-0 h-100 d-flex flex-column flex-shrink-0 ${showSidebar ? "" : "d-none d-lg-flex"}`} style={{ width: 256, zIndex: 1045, background: "#fff", overflowY: "auto", boxShadow: "2px 0 10px rgba(0,0,0,0.05)" }}>
         <div className="p-4 d-flex flex-column align-items-center border-bottom" style={{ borderColor: "#f1f5f9" }}>
-          <Image src="/cfei-logo.jpg" alt="CFEI" className="rounded-circle mb-3" width={80} height={80} />
+          <Image src="/school-logo.png" alt="School Logo" className="rounded-circle mb-3" width={80} height={80} />
           <div className="text-center">
             <div className="fw-bold" style={{ fontSize: "1.1rem", color: "#1f2937" }}>Super Admin</div>
             <div className="small" style={{ color: "#6b7280" }}>System Control Panel</div>

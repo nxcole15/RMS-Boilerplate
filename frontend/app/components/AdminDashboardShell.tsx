@@ -162,13 +162,13 @@ function Sidebar({ active, setActive, show, setShow, onExpandChange, hideRequest
   }, [onExpandChange]);
 
   const roleConfig = {
-    principal: { title: "Principal Panel", subtitle: "Full Access", initials: "PR", email: "principal@cfei.edu" },
-    registrar: { title: "Registrar Panel", subtitle: "Full Access", initials: "RG", email: "registrar@cfei.edu" },
-    accounting: { title: "Accounting Panel", subtitle: "Full Access", initials: "AC", email: "accounting@cfei.edu" },
-    teacher_coordinator: { title: "Teacher Coordinator", subtitle: "Full Access", initials: "TC", email: "admin@cfei.edu" },
+    principal: { title: "Principal Panel", subtitle: "Full Access", initials: "PR", email: "principal@school.edu" },
+    registrar: { title: "Registrar Panel", subtitle: "Full Access", initials: "RG", email: "registrar@school.edu" },
+    accounting: { title: "Accounting Panel", subtitle: "Full Access", initials: "AC", email: "accounting@school.edu" },
+    teacher_coordinator: { title: "Teacher Coordinator", subtitle: "Full Access", initials: "TC", email: "admin@school.edu" },
   };
 
-  const config = roleConfig[role as keyof typeof roleConfig] || { title: "Admin Panel", subtitle: "Full Access", initials: "AD", email: "admin@cfei.edu" };
+  const config = roleConfig[role as keyof typeof roleConfig] || { title: "Admin Panel", subtitle: "Full Access", initials: "AD", email: "admin@school.edu" };
 
   // Filter navigation items based on role
   let filteredNavItems = navItems;
@@ -225,7 +225,7 @@ function Sidebar({ active, setActive, show, setShow, onExpandChange, hideRequest
         {/* Logo */}
         <div className="sidebar-brand">
           <div className="sidebar-brand-group" style={{ flexDirection: "column", alignItems: "center", justifyContent: "center", width: "100%", borderBottom: "1px solid #f1f5f9", paddingBottom: "0.75rem" }}>
-            <Image src="/cfei-logo.jpg" alt="CFEI" className="sidebar-brand-logo" width={52} height={52} style={{ width: 52, height: 52, minWidth: 52, minHeight: 52, maxWidth: 52, maxHeight: 52 }} />
+            <Image src="/school-logo.png" alt="School Logo" className="sidebar-brand-logo" width={52} height={52} style={{ width: 52, height: 52, minWidth: 52, minHeight: 52, maxWidth: 52, maxHeight: 52 }} />
             <div className="sidebar-brand-info" style={{ alignItems: "center", textAlign: "center", marginTop: 6 }}>
               <div className="sidebar-brand-title" style={{ color: "#1f2937" }}>{config.title}</div><div style={{ color:"#6b7280", fontSize:11 }}>{config.subtitle}</div></div>
           </div>
@@ -8564,9 +8564,9 @@ function ReportsPanel() {
 /* ── Principal / Admin Profile Panel ──────────────────────────────── */
 function PrincipalProfilePanel({ adminName, role }: { adminName?: string | null; role?: string }) {
   const name  = adminName || (role === "principal" ? "Principal" : role === "registrar" ? "Registrar" : "Admin");
-  const email = role === "principal" ? "principal@cfei.edu.ph"
-              : role === "registrar"  ? "registrar@cfei.edu.ph"
-              : "admin@cfei.edu.ph";
+  const email = role === "principal" ? "principal@school.edu.ph"
+              : role === "registrar"  ? "registrar@school.edu.ph"
+              : "admin@school.edu.ph";
   const initials2 = name.split(" ").map((n: string) => n[0]).join("").slice(0, 2).toUpperCase() || "PR";
   const roleLabel = role === "principal" ? "Principal" : role === "registrar" ? "Registrar" : role === "accounting" ? "Accounting Officer" : "Administrator";
 
@@ -8729,7 +8729,7 @@ function PrincipalProfilePanel({ adminName, role }: { adminName?: string | null;
                     <div className="fw-semibold mb-1" style={{ fontSize:"0.85rem", color:"#374151" }}>Need to update your information?</div>
                     <div style={{ fontSize:"0.82rem", color:"#4b5563" }}>
                       Please contact the system administrator or email{" "}
-                      <a href="mailto:admin@cfei.edu.ph" style={{ color:"#374151", fontWeight:600 }}>admin@cfei.edu.ph</a>{" "}
+                      <a href="mailto:admin@school.edu.ph" style={{ color:"#374151", fontWeight:600 }}>admin@school.edu.ph</a>{" "}
                       with your updated details.
                     </div>
                   </div>

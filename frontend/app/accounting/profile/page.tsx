@@ -33,7 +33,7 @@ export default function AccountingProfilePage() {
 
   const name = "Accounting Officer";
   const accountingId = "ACC-2025-001";
-  const email = "accounting@cfei.edu.ph";
+  const email = "accounting@school.edu.ph";
   const department = "Financial Management";
 
   const initials = name.split(" ").map(n => n[0]).join("").toUpperCase().slice(0, 2);
@@ -71,7 +71,7 @@ export default function AccountingProfilePage() {
       {showSidebar && <div className="position-fixed top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-lg-none" style={{ zIndex: 1040 }} onClick={() => setShowSidebar(false)} />}
       <div className={`position-fixed top-0 start-0 h-100 d-flex flex-column flex-shrink-0 ${showSidebar ? "" : "d-none d-lg-flex"}`} style={{ width: 256, zIndex: 1045, background: "#ffffff", overflowY: "auto", boxShadow: "2px 0 8px rgba(0,0,0,0.1)" }}>
         <div className="p-4 d-flex flex-column align-items-center border-bottom" style={{ borderColor: "#f1f5f9" }}>
-          <Image src="/cfei-logo.jpg" alt="CFEI" className="rounded-circle mb-3 sidebar-brand-logo" width={180} height={180} />
+          <Image src="/school-logo.png" alt="School Logo" className="rounded-circle mb-3 sidebar-brand-logo" width={180} height={180} />
           <div className="text-center">
             <div className="fw-bold" style={{ fontSize: "1.1rem", color: "#1f2937" }}>Accounting</div>
             <div className="small" style={{ color: "#6b7280" }}>Payment Management</div>
@@ -295,7 +295,7 @@ export default function AccountingProfilePage() {
                         <div className="fw-semibold mb-1" style={{ fontSize:"0.85rem", color:"#374151" }}>Need to update your information?</div>
                         <div style={{ fontSize:"0.82rem", color:"#4b5563" }}>
                           Please contact the system administrator or email{" "}
-                          <a href="mailto:admin@cfei.edu.ph" style={{ color:"#374151", fontWeight:600 }}>admin@cfei.edu.ph</a>{" "}
+                          <a href="mailto:admin@school.edu.ph" style={{ color:"#374151", fontWeight:600 }}>admin@school.edu.ph</a>{" "}
                           with your updated details.
                         </div>
                       </div>
@@ -373,7 +373,7 @@ export default function AccountingProfilePage() {
                     <div className="fw-semibold mb-1" style={{ fontSize:"0.8rem", color:"#374151" }}>Need to update?</div>
                     <div style={{ fontSize:"0.75rem", color:"#4b5563" }}>
                       Contact{" "}
-                      <a href="mailto:admin@cfei.edu.ph" style={{ color:"#374151", fontWeight:600 }}>admin@cfei.edu.ph</a>
+                      <a href="mailto:admin@school.edu.ph" style={{ color:"#374151", fontWeight:600 }}>admin@school.edu.ph</a>
                     </div>
                   </div>
                 </div>

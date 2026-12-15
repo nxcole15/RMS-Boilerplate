@@ -82,7 +82,7 @@ export function PremiumDashboardShell({
 
       <nav ref={navRef} className="dash-nav landing-nav">
         <div className="landing-brand">
-          <img src="/cfei-logo.jpg" alt="CFEI" className="landing-brand-logo" />
+          <img src="/school-logo.png" alt="School Logo" className="landing-brand-logo" />
           <div>
             <div className="landing-brand-name">{portalTitle}</div>
             <div className="landing-brand-sub">{portalSubtitle}</div>
@@ -108,7 +108,7 @@ export function PremiumDashboardShell({
       </main>
 
       <footer className="dash-footer landing-footer">
-        <p className="landing-footer-copy mb-0">© 2026 Cebu Far East Institute. All rights reserved.</p>
+        <p className="landing-footer-copy mb-0">© 2026 [School Name]. All rights reserved.</p>
       </footer>
     </div>
   );

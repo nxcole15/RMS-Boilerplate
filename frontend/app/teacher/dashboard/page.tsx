@@ -147,7 +147,7 @@ function Sidebar({ active, setActive, show, setShow, onExpandChange }: { active:
         {/* Logo */}
         <div className="sidebar-brand">
           <div className="sidebar-brand-group" style={{ flexDirection: "column", alignItems: "center", justifyContent: "center", width: "100%" }}>
-            <Image src="/cfei-logo.jpg" alt="CFEI" className="sidebar-brand-logo" width={180} height={180} />
+            <Image src="/school-logo.png" alt="School Logo" className="sidebar-brand-logo" width={180} height={180} />
             <div className="sidebar-brand-info" style={{ alignItems: "center", textAlign: "center", marginTop: 10 }}>
               <div className="sidebar-brand-title" style={{ color: "#1f2937" }}>Teacher Portal</div>
             </div>
@@ -3987,7 +3987,7 @@ function ProfilePanel({ teacher }: { teacher?: { teacher_id: string; full_name: 
                     <div className="fw-semibold mb-1" style={{ fontSize:"0.85rem", color:"#374151" }}>Need to update your information?</div>
                     <div style={{ fontSize:"0.82rem", color:"#4b5563" }}>
                       Please visit the Registrar&apos;s Office or email{" "}
-                      <a href="mailto:registrar@cfei.edu.ph" style={{ color:"#374151", fontWeight:600 }}>registrar@cfei.edu.ph</a>{" "}
+                      <a href="mailto:registrar@school.edu.ph" style={{ color:"#374151", fontWeight:600 }}>registrar@school.edu.ph</a>{" "}
                       with your updated details.
                     </div>
                   </div>
@@ -4168,9 +4168,9 @@ export default function TeacherDashboardPage() {
           
           {/* Left side - Logo */}
           <div className="d-flex align-items-center gap-3">
-            <img src="/cfei-logo.jpg" alt="CFEI Logo" className="rounded-circle" style={{ width: 36, height: 36, objectFit: "cover", border: "2px solid #374151" }} />
+            <img src="/school-logo.png" alt="School Logo" className="rounded-circle" style={{ width: 36, height: 36, objectFit: "cover", border: "2px solid #374151" }} />
             <div className="d-none d-sm-block">
-              <div className="fw-bold" style={{ color: "#374151", fontSize: 14 }}>CFEI Portal</div>
+              <div className="fw-bold" style={{ color: "#374151", fontSize: 14 }}>School Portal</div>
               <div className="text-muted" style={{ fontSize: 11 }}>Teacher Dashboard</div>
             </div>
           </div>

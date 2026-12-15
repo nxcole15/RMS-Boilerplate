@@ -376,8 +376,8 @@ export default function EnrollmentPage() {
                 For enrollment inquiries, please contact the Registrar's Office:
               </p>
               <div className="d-flex flex-column gap-1 small">
-                <div><strong>Email:</strong> registrar@cfei.edu.ph</div>
-                <div><strong>Phone:</strong> (032) 123-4567</div>
+                <div><strong>Email:</strong> registrar@school.edu.ph</div>
+                <div><strong>Phone:</strong> [School Phone]</div>
                 <div><strong>Office Hours:</strong> Monday - Friday, 8:00 AM - 5:00 PM</div>
               </div>
             </div>
@@ -463,11 +463,11 @@ export default function EnrollmentPage() {
         {/* Logo / brand */}
         <div className="text-center mb-4">
           <div className="d-inline-flex align-items-center gap-3 mb-2">
-            <img src="/cfei-logo.jpg" alt="CFEI" className="rounded-circle" style={{ width:44, height:44, objectFit:"cover", border:"2px solid rgba(255,255,255,0.3)" }} />
+            <img src="/school-logo.png" alt="School Logo" className="rounded-circle" style={{ width:44, height:44, objectFit:"cover", border:"2px solid rgba(255,255,255,0.3)" }} />
             <img src="/newimlogo.png" alt="INFORM" className="rounded-3" style={{ width:44, height:44, objectFit:"cover" }} />
           </div>
           <div className="text-white fw-black fs-5">Student Enrollment</div>
-          <div style={{ color:"rgba(255,255,255,0.5)", fontSize:13 }}>Cebu Far East Institute · SY 2025–2026</div>
+          <div style={{ color:"rgba(255,255,255,0.5)", fontSize:13 }}>[School Name] · SY 2025–2026</div>
         </div>
 
         {/* Step bar */}
@@ -484,7 +484,7 @@ export default function EnrollmentPage() {
             {/* Scrollable content */}
             <div className="card-body p-0" style={{ overflowY:"auto", maxHeight:"52vh" }} onScroll={handleTermsScroll}>
               <div className="p-4" style={{ fontSize:"0.9rem", lineHeight:1.7, color:"#333" }}>
-                <h5 className="fw-bold mb-3">CEBU FAR EAST INSTITUTE — ENROLLMENT TERMS AND CONDITIONS</h5>
+                <h5 className="fw-bold mb-3">[SCHOOL NAME] — ENROLLMENT TERMS AND CONDITIONS</h5>
 
                 <p className="mb-3">
                   <strong>1. ENROLLMENT AGREEMENT</strong><br />
@@ -818,7 +818,7 @@ export default function EnrollmentPage() {
               {/* Declaration text */}
               <div className="rounded-3 p-4 mb-4" style={{ background:"#f8fafc", border:"1.5px solid #e2e8f0" }}>
                 <p className="fw-semibold text-dark mb-3" style={{ lineHeight:1.8 }}>
-                  I hereby agree to the terms and conditions of <strong>Cebu Far East Institute</strong> and certify that all the information I have provided in this enrollment form is <strong>true, accurate, and complete</strong> to the best of my knowledge.
+                  I hereby agree to the terms and conditions of <strong>[School Name]</strong> and certify that all the information I have provided in this enrollment form is <strong>true, accurate, and complete</strong> to the best of my knowledge.
                 </p>
                 <p className="text-muted small mb-3" style={{ lineHeight:1.7 }}>
                   I understand that providing false or misleading information may result in the cancellation of my enrollment and other disciplinary actions as deemed appropriate by the school administration.

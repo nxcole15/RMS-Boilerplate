@@ -29,7 +29,7 @@ interface ProfileData {
 const INITIAL_PROFILE: ProfileData = {
   id: "202400001",
   name: "Jamie Santos",
-  email: "jamie.santos@student.cfei.edu",
+  email: "jamie.santos@student.school.edu",
   phone: "+63 912 345 6789",
   address: "123 Basak, Lapu-Lapu City, Cebu",
   course: "STEM",
@@ -63,7 +63,7 @@ function Sidebar({ show, setShow }: { show: boolean; setShow: (b: boolean) => vo
       >
         <div className="sidebar-brand">
           <div className="sidebar-brand-group" style={{ flexDirection: expanded ? "column" : "row", alignItems: "center", justifyContent: "center", width: "100%" }}>
-            <img src="/cfei-logo.jpg" alt="CFEI" className="sidebar-brand-logo" />
+            <img src="/school-logo.png" alt="School Logo" className="sidebar-brand-logo" />
             {expanded && (
               <div className="sidebar-brand-info" style={{ alignItems: "center", textAlign: "center", marginTop: 10 }}>
                 <div className="sidebar-brand-title">Student Portal</div>
@@ -126,7 +126,7 @@ export default function ProfilePage() {
   const [loading, setLoading] = useState(true);
   const [toast, setToast] = useState<string | null>(null);
   const [sidebarShow, setSidebarShow] = useState(false);
-  const [profilePicture, setProfilePicture] = useState<string>("/cfei-logo.jpg");
+  const [profilePicture, setProfilePicture] = useState<string>("/school-logo.png");
   const [academicConfig, setAcademicConfig] = useState<AcademicConfig | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
@@ -199,7 +199,7 @@ export default function ProfilePage() {
   const handleCancel = () => {
     setEditMode(false);
     setProfile(INITIAL_PROFILE);
-    setProfilePicture("/cfei-logo.jpg");
+    setProfilePicture("/school-logo.png");
   };
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {

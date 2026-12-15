@@ -72,9 +72,9 @@ export default function TeacherLoginPage() {
       <header className="bg-white bg-opacity-90 backdrop-blur border-bottom border-light shadow-sm">
         <div className="container py-3">
           <Link href="/" className="d-flex align-items-center gap-3 text-decoration-none text-dark">
-            <Image src="/cfei-logo.jpg" alt="CFEI" className="rounded-circle" width={40} height={40} style={{ objectFit: "cover", border: "2px solid #dc2626" }} />
+            <Image src="/school-logo.png" alt="School Logo" className="rounded-circle" width={40} height={40} style={{ objectFit: "cover", border: "2px solid #dc2626" }} />
             <div>
-              <h5 className="mb-0 fw-bold" style={{ color: "#dc2626" }}>Cebu Far East Institute</h5>
+              <h5 className="mb-0 fw-bold" style={{ color: "#dc2626" }}>[School Name]</h5>
               <p className="mb-0 text-muted small">Student Information System</p>
             </div>
           </Link>
@@ -100,7 +100,7 @@ export default function TeacherLoginPage() {
               <div className="bg-white rounded-4 shadow-lg p-5" style={{ border: "1px solid #fbbf24" }}>
                 {/* Logo Area with Login Text */}
                 <div className="d-flex flex-column align-items-center mb-5">
-                  <Image src="/cfei-logo.jpg" alt="CFEI" className="rounded-circle mb-4" width={56} height={56} style={{ objectFit: "cover", border: "2px solid #dc2626" }} />
+                  <Image src="/school-logo.png" alt="School Logo" className="rounded-circle mb-4" width={56} height={56} style={{ objectFit: "cover", border: "2px solid #dc2626" }} />
                   <h2 className="fw-bold mb-4" style={{ color: "#dc2626" }}>Login</h2>
                   <p className="text-muted text-center mb-0" style={{ fontSize: "14px" }}>Access your class management and grading portal</p>
                 </div>
@@ -197,7 +197,7 @@ export default function TeacherLoginPage() {
               </div>
 
               <p className="text-center text-muted small mt-5">
-                © 2026 Cebu Far East Institute. All rights reserved.
+                © 2026 [School Name]. All rights reserved.
               </p>
             </div>
           </div>
